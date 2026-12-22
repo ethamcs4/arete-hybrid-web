@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-go]').forEach(el=>{const go=()=>{location.href=el.dataset.go};el.addEventListener('click',go);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
