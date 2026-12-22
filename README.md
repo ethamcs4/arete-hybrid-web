@@ -1,15 +1,14 @@
-# Areté Hybrid Performance — migración
+# Areté Hybrid Performance
 
-Reconstrucción preliminar del contenido público de https://aretehybrid.com/. No es una copia visual exacta ni una exportación de Framer. No publicar como producción todavía.
+Web estática independiente de Framer, alojada en Cloudflare Workers. URL de acceso: https://arete-hybrid-web.ethamcs4.workers.dev/
 
-## Vista previa
-Servir la carpeta `site/` mediante HTTP. En Cloudflare Pages: conectar este repositorio, rama `main`, sin framework, sin comando de compilación y directorio de salida `site`.
+## Desarrollo
+Servir la carpeta `site/` por HTTP. El despliegue actual está conectado a la rama `main` en Cloudflare. Las imágenes se sirven localmente; las tipografías se cargan desde Google Fonts. No se requiere un dominio personalizado.
 
-## Pendientes
-- Recuperar logo, tipografías, fotografías, vídeos y animaciones originales.
-- Revisar rutas, perfil HYROX y enlaces de registro; probar en navegador móvil y escritorio.
-- Revisar política de privacidad, aviso legal, cookies, SEO y analítica.
-- Mantener `noindex` y robots.txt hasta aprobar la versión final.
-- No conectar el dominio ni cancelar Framer hasta validar la nueva web. Conservar los DNS de correo y comprobar la renovación del dominio.
-
-Repositorio público por decisión del propietario: no almacenar claves, datos personales ni archivos privados.
+## Estado
+- Diseño de portada validado por el propietario; los vídeos originales se han omitido a petición del propietario.
+- Metodología reconstruida a partir del contenido recuperado de portada; no es una copia verificada de la antigua subpágina.
+- Privacidad: información técnica provisional, pendiente de completar y revisar. No se ha recuperado el texto original.
+- Se mantiene noindex y la restricción de robots hasta decidir la indexación y completar la revisión legal.
+- Verificar la publicación en Workers y los enlaces de inscripción antes de cancelar Framer. No cambiar DNS ni cancelar el dominio o servicios de correo automáticamente.
+- Repositorio público: nunca subir credenciales ni datos de clientes.
